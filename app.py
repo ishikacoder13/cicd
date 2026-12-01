@@ -1,15 +1,11 @@
-from flask import Flask, jsonify
+from flask import Flask, jsonify, render_template
 
 app = Flask(__name__)
 
 
 @app.route("/")
 def home():
-    return """
-    <h1>End-to-End CI/CD Pipeline</h1>
-    <h2>Cloud Computing and DevOps Project</h2>
-    <p>My first application is running successfully!</p>
-    """
+    return render_template("index.html")
 
 
 @app.route("/health")

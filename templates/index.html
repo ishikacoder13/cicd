@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevOpsFlow | CI/CD Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="layout">
+
+    <aside class="sidebar">
+        <div class="brand">◈ DevOpsFlow</div>
+
+        <p class="menu-label">WORKSPACE</p>
+        <a class="nav-item active" href="/">▦ Dashboard</a>
+        <a class="nav-item" href="#pipeline">⇄ Pipeline</a>
+        <a class="nav-item" href="#technology">◇ Technologies</a>
+        <a class="nav-item" href="#about">ⓘ About Project</a>
+
+        <div class="sidebar-bottom">
+            <span class="status-dot"></span>
+            System Operational
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <p class="breadcrumb">Workspace / Overview</p>
+                <h2>Dashboard</h2>
+            </div>
+            <div class="profile">CC <span>Cloud & DevOps</span></div>
+        </header>
+
+        <section class="welcome">
+            <div>
+                <p class="eyebrow">CLOUD COMPUTING & DEVOPS PROJECT</p>
+                <h1>Automate. Build. Deploy.</h1>
+                <p class="welcome-text">
+                    An end-to-end CI/CD pipeline powered by Flask,
+                    Docker and GitHub Actions.
+                </p>
+                <a href="#pipeline" class="primary-btn">Explore Pipeline →</a>
+            </div>
+            <div class="hero-symbol">⌘</div>
+        </section>
+
+        <section class="stats">
+            <div class="stat-card">
+                <p>APPLICATION</p>
+                <h2>Flask</h2>
+                <span>● Running locally</span>
+            </div>
+
+            <div class="stat-card">
+                <p>CONTAINERIZATION</p>
+                <h2>Docker</h2>
+                <span>● Image published</span>
+            </div>
+
+            <div class="stat-card">
+                <p>AUTOMATION</p>
+                <h2>GitHub Actions</h2>
+                <span>● Workflow passed</span>
+            </div>
+        </section>
+
+        <section id="pipeline" class="section">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">AUTOMATION WORKFLOW</p>
+                    <h2>CI/CD Pipeline</h2>
+                </div>
+                <span class="success-badge">✓ Workflow configured</span>
+            </div>
+
+            <div class="pipeline">
+                <div class="pipeline-card">
+                    <div class="stage-icon">01</div>
+                    <h3>Code</h3>
+                    <p>Source code stored in GitHub repository.</p>
+                    <span>GitHub</span>
+                </div>
+
+                <div class="connector">→</div>
+
+                <div class="pipeline-card">
+                    <div class="stage-icon">02</div>
+                    <h3>Test</h3>
+                    <p>Automated tests validate the application.</p>
+                    <span>Python + Flask</span>
+                </div>
+
+                <div class="connector">→</div>
+
+                <div class="pipeline-card">
+                    <div class="stage-icon">03</div>
+                    <h3>Build</h3>
+                    <p>Docker creates a container image.</p>
+                    <span>Docker</span>
+                </div>
+
+                <div class="connector">→</div>
+
+                <div class="pipeline-card">
+                    <div class="stage-icon">04</div>
+                    <h3>Publish</h3>
+                    <p>Image is pushed to container registry.</p>
+                    <span>GHCR</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="technology" class="section">
+            <p class="eyebrow">OUR TECH STACK</p>
+            <h2>Technologies Used</h2>
+
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <div class="tech-symbol">Py</div>
+                    <h3>Python & Flask</h3>
+                    <p>Backend application and API development.</p>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-symbol">◈</div>
+                    <h3>Docker</h3>
+                    <p>Application containerization.</p>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-symbol">⌘</div>
+                    <h3>GitHub Actions</h3>
+                    <p>Continuous integration and automation.</p>
+                </div>
+
+                <div class="tech-card">
+                    <div class="tech-symbol">GH</div>
+                    <h3>GHCR</h3>
+                    <p>Docker image storage and publishing.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <p class="eyebrow">ABOUT THE PROJECT</p>
+            <h2>Making software delivery smarter.</h2>
+            <p>
+                This project demonstrates how a web application can be
+                tested, containerized and published through an automated
+                CI/CD workflow. It reduces repetitive manual work and
+                makes the software delivery process more consistent.
+            </p>
+        </section>
+
+        <footer>
+            <span>DevOpsFlow · Cloud Computing Project</span>
+            <span>Built with Flask, Docker & GitHub Actions</span>
+        </footer>
+
+    </main>
+</div>
+
+</body>
+</html>
